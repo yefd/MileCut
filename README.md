@@ -81,7 +81,7 @@ Finally, C3RD comprises 1146 queries, and each query has 100 candidate civil cas
 </details>
 
 ### Download
-You can download C3RD through google drive([link](https://drive.google.com/file/d/1LwaEWc7iYEu6qDFKu5wworGOkKFouLm3)).
+You can download C3RD through [huggingface](https://huggingface.co/datasets/yefd/C3RD) or google drive([link](https://drive.google.com/file/d/1LwaEWc7iYEu6qDFKu5wworGOkKFouLm3)).
 
 ### Data structure
 The dataset consists of several [query, candidate cases, ground-truth labels].
